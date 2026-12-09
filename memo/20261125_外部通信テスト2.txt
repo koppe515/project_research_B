@@ -63,3 +63,6 @@ New-NetFirewallRule -DisplayName "NDN TCP 6363" -Direction Inbound -Protocol TCP
 Set-NetFirewallRule -DisplayName "NDN*" -Profile Private
 いらなくなったら...
 Remove-NetFirewallRule -DisplayName "NDN*"
+
+12/9追記 通信はうまくいったはず (なぜか記録ないけど)
+次はNDNで通信できるか確かめよう

@@ -8,6 +8,7 @@ services:
     ports: # ポートフォワーディング
       - "6363:6363/udp"   # 外部とのNDN通信窓口をここに集中
       - "6363:6363/tcp"
+      - "8080:8080" # テスト用
     volumes:
       - ./workspace:/workspace
     networks:
